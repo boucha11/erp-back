@@ -23,6 +23,13 @@ const users = [
   { name: "Stock Manager",       email: "stock@erp.com",       password: "123456", role: "STOCK_MANAGER",      department: "Stock",        accountStatus: "approved" },
   { name: "Purchase Manager",    email: "purchase@erp.com",    password: "123456", role: "PURCHASE_MANAGER",   department: "Purchase",     accountStatus: "approved" },
   { name: "Depot Manager",       email: "depot@erp.com",       password: "123456", role: "DEPOT_MANAGER",      department: "None",         accountStatus: "approved" },
+  { name: "Administrateur GPAO",  email: "gpao@erp.com",        password: "123456", role: "PRODUCTION_MANAGER", department: "None",         accountStatus: "approved", position: "Administrateur GPAO" },
+  { name: "Responsable Production", email: "rp@erp.com",        password: "123456", role: "PRODUCTION_MANAGER", department: "None",         accountStatus: "approved", position: "Responsable Production" },
+  { name: "Planificateur",        email: "pl@erp.com",          password: "123456", role: "PRODUCTION_MANAGER", department: "None",         accountStatus: "approved", position: "Planificateur" },
+  { name: "Operateur Atelier",    email: "oa@erp.com",          password: "123456", role: "PRODUCTION_MANAGER", department: "None",         accountStatus: "approved", position: "Operateur Atelier" },
+  { name: "Responsable Qualite",  email: "rq@erp.com",          password: "123456", role: "PRODUCTION_MANAGER", department: "None",         accountStatus: "approved", position: "Responsable Qualite" },
+  { name: "Responsable Maintenance", email: "rm@erp.com",       password: "123456", role: "MAINTENANCE_MANAGER", department: "None",        accountStatus: "approved", position: "Responsable Maintenance" },
+  { name: "Responsable Atelier",  email: "rt@erp.com",          password: "123456", role: "MAINTENANCE_MANAGER", department: "None",        accountStatus: "approved", position: "Responsable Atelier" },
 ];
 
 // ─── EMM Hardware — Équerres de Chaise (prices × 100) ────────────────────────

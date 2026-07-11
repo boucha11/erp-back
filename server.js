@@ -151,6 +151,7 @@ fastify.register(require("./online-sales/routes/stockRefill.routes"),      { pre
 
 // GMAO intégré
 fastify.register(require("./modules/gmao/routes/gmao.routes"), { prefix: "/api/gmao" });
+fastify.register(require("./modules/gpao/routes/gpao.routes"), { prefix: "/api/gpao" });
 
 // â”€â”€ Health check â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 fastify.get("/", async (req, reply) => {
